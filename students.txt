@@ -1,0 +1,2 @@
+101|Arun|CSE|9.30
+102|Rikki|AIML|8.50

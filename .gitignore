@@ -1,4 +1,4 @@
 *.exe
 campus_assist
 *.o
-*.txt
+tmp_*.txt
